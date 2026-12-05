@@ -504,6 +504,9 @@ input[type=range]{width:100%;accent-color:var(--agua)}
 .cierre p{color:#C9D6E3;max-width:640px;margin:0 auto 28px}
 .lp-pie{background:var(--noche-3);color:#9FB0C2;text-align:center;font-size:14px;padding:22px 16px}
 .lp-pie a{color:#fff;font-weight:600}
+/* 2026-12-04 · La coma del título va pegada al resaltado: en celular quedaba sola al inicio de la línea. */
+.lp-larga{margin-left:-6px}
+.pegado{white-space:nowrap}.pegado .res{white-space:normal;display:inline;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 /* 2026-12-04 · En celular el botón de la barra no cabía junto al logo y la página se corría de lado (431 px en pantalla de 360). */
 @media(max-width:560px){.lp-nav img{height:32px}.lp-nav .btn{height:42px;padding:0 16px;font-size:14px}.lp-larga{display:none}}
 </style>
@@ -554,7 +557,7 @@ input[type=range]{width:100%;accent-color:var(--agua)}
 <!-- 1 · PORTADA -->
 <section class="hero" id="inicio"><div class="cont">
   <span class="ceja">Aula Virtual Folio Digital · Capacitación para empresas</span>
-  <h1>Capacite a su equipo en <span class="res r-oro">gestión documental</span>, desde el celular o el computador</h1>
+  <h1>Capacite a su equipo en <span class="pegado"><span class="res r-oro">gestión documental</span>,</span> desde el celular o el computador</h1>
   <p class="sub">Módulos cortos, retos prácticos, evaluación que se califica sola y certificado con código QR.</p>
   <div class="pantalla"><video controls preload="metadata" poster="../videos/video-5.jpg" src="../videos/video-5.mp4"></video></div>
   <div class="ctas"><a class="btn btn-oro" href="https://wa.me/573118345024?text=Hola%2C%20quiero%20cotizar%20la%20capacitaci%C3%B3n%20del%20Aula%20Virtual%20para%20mi%20equipo" target="_blank" rel="noopener">Cotizar la capacitación <svg class="i" style="width:18px;height:18px"><use href="#i-chat"/></svg></a></div>
