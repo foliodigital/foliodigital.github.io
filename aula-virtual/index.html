@@ -504,6 +504,8 @@ input[type=range]{width:100%;accent-color:var(--agua)}
 .cierre p{color:#C9D6E3;max-width:640px;margin:0 auto 28px}
 .lp-pie{background:var(--noche-3);color:#9FB0C2;text-align:center;font-size:14px;padding:22px 16px}
 .lp-pie a{color:#fff;font-weight:600}
+/* 2026-12-04 · En celular el botón de la barra no cabía junto al logo y la página se corría de lado (431 px en pantalla de 360). */
+@media(max-width:560px){.lp-nav img{height:32px}.lp-nav .btn{height:42px;padding:0 16px;font-size:14px}.lp-larga{display:none}}
 </style>
 </head>
 <body>
@@ -546,7 +548,7 @@ input[type=range]{width:100%;accent-color:var(--agua)}
 </svg>
 <header class="lp-nav"><div class="cont">
   <img src="../logo-oscuro.svg" alt="Folio Digital">
-  <a class="btn btn-oro" href="https://wa.me/573118345024?text=Hola%2C%20quiero%20cotizar%20la%20capacitaci%C3%B3n%20del%20Aula%20Virtual%20para%20mi%20equipo" target="_blank" rel="noopener">Cotizar por WhatsApp <svg class="i" style="width:18px;height:18px"><use href="#i-chat"/></svg></a>
+  <a class="btn btn-oro" href="https://wa.me/573118345024?text=Hola%2C%20quiero%20cotizar%20la%20capacitaci%C3%B3n%20del%20Aula%20Virtual%20para%20mi%20equipo" target="_blank" rel="noopener">Cotizar<span class="lp-larga"> por WhatsApp</span> <svg class="i" style="width:18px;height:18px"><use href="#i-chat"/></svg></a>
 </div></header>
 
 <!-- 1 · PORTADA -->
